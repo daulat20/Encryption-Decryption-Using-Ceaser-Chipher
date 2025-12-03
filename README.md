@@ -1,0 +1,2 @@
+This project is built using Python with the Tkinter module to create a user-friendly desktop interface. It includes a static information page explaining the purpose of the tool and the Caesar Cipher concept.
+The main functionality uses the Caesar Cipher algorithm to encrypt and decrypt messages by shifting characters based on a user-defined key. The application allows users to enter text, choose shift values, and instantly see the encrypted or decrypted output.
